@@ -1,12 +1,112 @@
 {
   "date": "2026-12-04",
-  "prompts": [],
+  "prompts": [
+    "Name a country with the letter L in its name",
+    "Name a bank where you can open a personal account",
+    "Name a cookie, biscuit, or cracker brand",
+    "Name a one-word sport that ends in -ball",
+    "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+    "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+    "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs"
+  ],
   "players": [
     {
+      "username": "licensetokrill69",
+      "score": 270,
+      "answers": [
+        {
+          "prompt": "Name a country with the letter L in its name",
+          "answer": "Chile",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a bank where you can open a personal account",
+          "answer": "Rabobank",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a cookie, biscuit, or cracker brand",
+          "answer": "Keebler",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a one-word sport that ends in -ball",
+          "answer": "ball ball",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+          "answer": "James Spader",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+          "answer": "Imran Khan",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+          "answer": "Alligator",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
+    },
+    {
       "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 235,
+      "answers": [
+        {
+          "prompt": "Name a country with the letter L in its name",
+          "answer": "Saint Lucia",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a bank where you can open a personal account",
+          "answer": "Charles Schwab Bank",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a cookie, biscuit, or cracker brand",
+          "answer": "Trader Joe's",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a one-word sport that ends in -ball",
+          "answer": "Pickleball",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+          "answer": "doanlad trump",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+          "answer": "Brontosaurus",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "doctor_krill",
@@ -22,12 +122,6 @@
     },
     {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
       "score": null,
       "answers": null,
       "rank": null
