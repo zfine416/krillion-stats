@@ -11,6 +11,104 @@
   ],
   "players": [
     {
+      "username": "tom_danks",
+      "score": 410,
+      "answers": [
+        {
+          "prompt": "Name a country with the letter L in its name",
+          "answer": "Timor-Leste",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a bank where you can open a personal account",
+          "answer": "Capital One",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a cookie, biscuit, or cracker brand",
+          "answer": "Goya",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a one-word sport that ends in -ball",
+          "answer": "Kickball",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+          "answer": "Noah Syndergaard",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+          "answer": "George Weah",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+          "answer": "Horseshoe crab",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "username": "drewsolver",
+      "score": 295,
+      "answers": [
+        {
+          "prompt": "Name a country with the letter L in its name",
+          "answer": "Saint Lucia",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a bank where you can open a personal account",
+          "answer": "melrose credit union",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a cookie, biscuit, or cracker brand",
+          "answer": "Fudge Stripes",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a one-word sport that ends in -ball",
+          "answer": "Handball",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an actor from Friends, The Office (US), Stranger Things, Breaking Bad, or Game of Thrones",
+          "answer": "Sean Astin",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name someone who campaigned to lead a country that exists today (as president, prime minister, or an equivalent leader)",
+          "answer": "Bob Dole",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a dinosaur or another kind of animal that lived during the age of the dinosaurs",
+          "answer": "bearded dragon",
+          "score": 0,
+          "tier": null
+        }
+      ],
+      "rank": 2
+    },
+    {
       "username": "licensetokrill69",
       "score": 270,
       "answers": [
@@ -57,7 +155,7 @@
           "tier": "schooler"
         }
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "username": "deepseaman69",
@@ -106,7 +204,7 @@
           "tier": "schooler"
         }
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "username": "doctor_krill",
@@ -115,19 +213,7 @@
       "rank": null
     },
     {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
       "score": null,
       "answers": null,
       "rank": null
