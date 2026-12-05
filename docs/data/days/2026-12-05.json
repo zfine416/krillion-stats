@@ -1,18 +1,161 @@
 {
   "date": "2026-12-05",
-  "prompts": [],
+  "prompts": [
+    "Name a type of coffee or tea",
+    "Name a city or town that starts with the letter M",
+    "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+    "Name a musical instrument you have to blow into to play",
+    "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+    "Name an official currency of a country in Europe or Asia",
+    "Name an ice cream or frozen yogurt brand"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "doctor_krill",
+      "score": 440,
+      "answers": [
+        {
+          "prompt": "Name a type of coffee or tea",
+          "answer": "Lavender tea",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town that starts with the letter M",
+          "answer": "Massapequa",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+          "answer": "Gru",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a musical instrument you have to blow into to play",
+          "answer": "Pan flute",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+          "answer": "President",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an official currency of a country in Europe or Asia",
+          "answer": "Israeli shekel",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an ice cream or frozen yogurt brand",
+          "answer": "Caffè Panna",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 1
     },
     {
-      "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "tom_danks",
+      "score": 435,
+      "answers": [
+        {
+          "prompt": "Name a type of coffee or tea",
+          "answer": "Marco Polo",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a city or town that starts with the letter M",
+          "answer": "Manistee",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+          "answer": "Doctor Octopus",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a musical instrument you have to blow into to play",
+          "answer": "Piccolo",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+          "answer": "Ticket to Ride",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an official currency of a country in Europe or Asia",
+          "answer": "Thai baht",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an ice cream or frozen yogurt brand",
+          "answer": "Moomers",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "deepseaman69",
+      "score": 325,
+      "answers": [
+        {
+          "prompt": "Name a type of coffee or tea",
+          "answer": "Iced Brown Sugar Oatmilk Shaken Espresso",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town that starts with the letter M",
+          "answer": "Monterrey",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+          "answer": "Mother Gothel",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a musical instrument you have to blow into to play",
+          "answer": "Piccolo",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+          "answer": "soyre",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an official currency of a country in Europe or Asia",
+          "answer": "Vietnamese dong",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an ice cream or frozen yogurt brand",
+          "answer": "McConnell's",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "drewsolver",
@@ -28,12 +171,6 @@
     },
     {
       "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
       "score": null,
       "answers": null,
       "rank": null
