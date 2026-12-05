@@ -109,6 +109,104 @@
       "rank": 2
     },
     {
+      "username": "idi0tsammich",
+      "score": 385,
+      "answers": [
+        {
+          "prompt": "Name a type of coffee or tea",
+          "answer": "Genmaicha",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town that starts with the letter M",
+          "answer": "Mana",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+          "answer": "Sid Phillips",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a musical instrument you have to blow into to play",
+          "answer": "French horn",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+          "answer": "Forest",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an official currency of a country in Europe or Asia",
+          "answer": "Pound sterling",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name an ice cream or frozen yogurt brand",
+          "answer": "OddFellows",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "drewsolver",
+      "score": 355,
+      "answers": [
+        {
+          "prompt": "Name a type of coffee or tea",
+          "answer": "Cold brew",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a city or town that starts with the letter M",
+          "answer": "Massapequa",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+          "answer": "Syndrome",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a musical instrument you have to blow into to play",
+          "answer": "Baritone saxophone",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+          "answer": "Mahjong",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an official currency of a country in Europe or Asia",
+          "answer": "Thai baht",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an ice cream or frozen yogurt brand",
+          "answer": "Little Man",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "username": "deepseaman69",
       "score": 325,
       "answers": [
@@ -155,25 +253,56 @@
           "tier": "deepcut"
         }
       ],
-      "rank": 3
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "rank": 5
     },
     {
       "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 245,
+      "answers": [
+        {
+          "prompt": "Name a type of coffee or tea",
+          "answer": "Oolong tea",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a city or town that starts with the letter M",
+          "answer": "Maiden",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a villain from a movie by Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky Studios",
+          "answer": "Jafar",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a musical instrument you have to blow into to play",
+          "answer": "Oboe",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a board or tabletop game that doesn't use dice (games played with a standard deck of cards don't count)",
+          "answer": "Hungry Hungry Hippos",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an official currency of a country in Europe or Asia",
+          "answer": "Turkish lira",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an ice cream or frozen yogurt brand",
+          "answer": "Halo Top",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 6
     }
   ]
 }
