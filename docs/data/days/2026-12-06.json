@@ -1,42 +1,308 @@
 {
   "date": "2026-12-06",
-  "prompts": [],
+  "prompts": [
+    "Name a type of bread or flatbread",
+    "Name a country whose name is two words long",
+    "Name a fictional prince or princess",
+    "Name a type of glue or tape",
+    "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+    "Name an empire or ruling dynasty from history",
+    "Name a video game published by Nintendo"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 425,
+      "answers": [
+        {
+          "prompt": "Name a type of bread or flatbread",
+          "answer": "Gluten-free bread",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country whose name is two words long",
+          "answer": "Solomon Islands",
+          "score": 100,
+          "tier": "krillion"
+        },
+        {
+          "prompt": "Name a fictional prince or princess",
+          "answer": "Shrek",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of glue or tape",
+          "answer": "Overgrip",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+          "answer": "Leopard seal",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an empire or ruling dynasty from history",
+          "answer": "Inca Empire",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a video game published by Nintendo",
+          "answer": "Super Mario Strikers",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 395,
+      "answers": [
+        {
+          "prompt": "Name a type of bread or flatbread",
+          "answer": "Focaccia",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country whose name is two words long",
+          "answer": "Solomon Islands",
+          "score": 100,
+          "tier": "krillion"
+        },
+        {
+          "prompt": "Name a fictional prince or princess",
+          "answer": "Rykard",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of glue or tape",
+          "answer": "Kinesiology tape",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+          "answer": "Beluga",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an empire or ruling dynasty from history",
+          "answer": "Ming dynasty",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a video game published by Nintendo",
+          "answer": "Bomberman 64",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
     },
     {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "deepseaman69",
+      "score": 390,
+      "answers": [
+        {
+          "prompt": "Name a type of bread or flatbread",
+          "answer": "Pumpkin bread",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country whose name is two words long",
+          "answer": "Saint Lucia",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional prince or princess",
+          "answer": "The Frog Prince",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of glue or tape",
+          "answer": "Metal tape",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+          "answer": "Sperm whale",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name an empire or ruling dynasty from history",
+          "answer": "House of Koxinga",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a video game published by Nintendo",
+          "answer": "Luigi's Mansion",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 380,
+      "answers": [
+        {
+          "prompt": "Name a type of bread or flatbread",
+          "answer": "Portuguese roll",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country whose name is two words long",
+          "answer": "East Timor",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional prince or princess",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a type of glue or tape",
+          "answer": "Cloth tape",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+          "answer": "Narwhal",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an empire or ruling dynasty from history",
+          "answer": "Mithridatic dynasty",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a video game published by Nintendo",
+          "answer": "Harvest Moon",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 280,
+      "answers": [
+        {
+          "prompt": "Name a type of bread or flatbread",
+          "answer": "Focaccia",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country whose name is two words long",
+          "answer": "San Marino",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional prince or princess",
+          "answer": "Alice (Kingdom Hearts)",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of glue or tape",
+          "answer": "Double-sided tape",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+          "answer": "Sea lion",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name an empire or ruling dynasty from history",
+          "answer": "Byzantine Empire",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a video game published by Nintendo",
+          "answer": "Donkey Kong 3",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 275,
+      "answers": [
+        {
+          "prompt": "Name a type of bread or flatbread",
+          "answer": "Raisin challah",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country whose name is two words long",
+          "answer": "virgin",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a fictional prince or princess",
+          "answer": "Princess Poppy",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of glue or tape",
+          "answer": "Gorilla Glue",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of whale, penguin, or seal (all cetaceans and pinnipeds count)",
+          "answer": "Emperor penguin",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name an empire or ruling dynasty from history",
+          "answer": "Han dynasty",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a video game published by Nintendo",
+          "answer": "Duck Hunt",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 6
     }
   ]
 }
