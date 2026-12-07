@@ -1,39 +1,262 @@
 {
   "date": "2026-12-07",
-  "prompts": [],
+  "prompts": [
+    "Name something that comes in pairs",
+    "Name a TV show that has a movie based on it",
+    "Name a city in China or Russia (towns count too)",
+    "Name a procedure you can get at the dentist",
+    "Name a brand of headphones or earbuds",
+    "Name an area of law a lawyer can specialize in",
+    "Name an app with at least 100,000 ratings on the App Store (in any country)"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "tom_danks",
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name something that comes in pairs",
+          "answer": "Irises",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show that has a movie based on it",
+          "answer": "Rugrats",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a city in China or Russia (towns count too)",
+          "answer": "Yichang",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a procedure you can get at the dentist",
+          "answer": "Crown repair",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brand of headphones or earbuds",
+          "answer": "Xbox",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an area of law a lawyer can specialize in",
+          "answer": "Cross-border mergers and acquisitions",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+          "answer": "GuitarTuna",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 365,
+      "answers": [
+        {
+          "prompt": "Name something that comes in pairs",
+          "answer": "Testicles",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a TV show that has a movie based on it",
+          "answer": "Mighty Morphin Power Rangers",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a city in China or Russia (towns count too)",
+          "answer": "Vladivostok",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a procedure you can get at the dentist",
+          "answer": "Grills",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brand of headphones or earbuds",
+          "answer": "Bang & Olufsen",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an area of law a lawyer can specialize in",
+          "answer": "Prediction market law",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+          "answer": "Strava",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
     },
     {
-      "username": "tom_danks",
+      "username": "doctor_krill",
+      "score": 355,
+      "answers": [
+        {
+          "prompt": "Name something that comes in pairs",
+          "answer": "Tapered jeans",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show that has a movie based on it",
+          "answer": "love isaj]sd",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a city in China or Russia (towns count too)",
+          "answer": "Xingzhen",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a procedure you can get at the dentist",
+          "answer": "Overbite correction",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brand of headphones or earbuds",
+          "answer": "SKYLRK",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an area of law a lawyer can specialize in",
+          "answer": "Environmental law",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+          "answer": "CapCut",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 355,
+      "answers": [
+        {
+          "prompt": "Name something that comes in pairs",
+          "answer": "hats",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a TV show that has a movie based on it",
+          "answer": "Entourage",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city in China or Russia (towns count too)",
+          "answer": "Hangzhou",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a procedure you can get at the dentist",
+          "answer": "Palate expander",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brand of headphones or earbuds",
+          "answer": "Sennheiser",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an area of law a lawyer can specialize in",
+          "answer": "Bird law",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+          "answer": "Underdog",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "deepseaman69",
+      "score": 250,
+      "answers": [
+        {
+          "prompt": "Name something that comes in pairs",
+          "answer": "Socks",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a TV show that has a movie based on it",
+          "answer": "stranger",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a city in China or Russia (towns count too)",
+          "answer": "Zhaodong",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a procedure you can get at the dentist",
+          "answer": "Root canal",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a brand of headphones or earbuds",
+          "answer": "Yamaha",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an area of law a lawyer can specialize in",
+          "answer": "Dental law",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+          "answer": "monkey",
+          "score": 0,
+          "tier": null
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
