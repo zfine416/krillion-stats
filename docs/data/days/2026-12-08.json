@@ -1,39 +1,262 @@
 {
   "date": "2026-12-08",
-  "prompts": [],
+  "prompts": [
+    "Name a type of pepper",
+    "Name a pro sports team that has won its league championship since 2000",
+    "Name a TV channel for kids",
+    "Name a chemical element whose name ends in N, R, or E",
+    "Name a game you can play with a standard deck of cards",
+    "Name a programming language or a fictional language",
+    "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 445,
+      "answers": [
+        {
+          "prompt": "Name a type of pepper",
+          "answer": "Hawaiian chili pepper",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a pro sports team that has won its league championship since 2000",
+          "answer": "Renault",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV channel for kids",
+          "answer": "Nicktoons",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a chemical element whose name ends in N, R, or E",
+          "answer": "Bromine",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a game you can play with a standard deck of cards",
+          "answer": "President",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a programming language or a fictional language",
+          "answer": "Ewokese",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+          "answer": "Palestine",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name a type of pepper",
+          "answer": "Kung Pao",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a pro sports team that has won its league championship since 2000",
+          "answer": "Phoenix Mercury",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV channel for kids",
+          "answer": "Toonami",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a chemical element whose name ends in N, R, or E",
+          "answer": "Xenon",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a game you can play with a standard deck of cards",
+          "answer": "Spit",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a programming language or a fictional language",
+          "answer": "Chakobsa",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+          "answer": "Haiti",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 390,
+      "answers": [
+        {
+          "prompt": "Name a type of pepper",
+          "answer": "Hunan pepper",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a pro sports team that has won its league championship since 2000",
+          "answer": "Leicester City",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV channel for kids",
+          "answer": "Nickelodeon",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a chemical element whose name ends in N, R, or E",
+          "answer": "Boron",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a game you can play with a standard deck of cards",
+          "answer": "President",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a programming language or a fictional language",
+          "answer": "Chitauri",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+          "answer": "Trinidad and Tobago",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "tom_danks",
+      "score": 305,
+      "answers": [
+        {
+          "prompt": "Name a type of pepper",
+          "answer": "Serrano",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a pro sports team that has won its league championship since 2000",
+          "answer": "San Jose Earthquakes",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a TV channel for kids",
+          "answer": "Disney Channel",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a chemical element whose name ends in N, R, or E",
+          "answer": "Boron",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a game you can play with a standard deck of cards",
+          "answer": "Chinese Poker",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a programming language or a fictional language",
+          "answer": "Elvish",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+          "answer": "Malta",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "deepseaman69",
+      "score": 275,
+      "answers": [
+        {
+          "prompt": "Name a type of pepper",
+          "answer": "Bell pepper",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a pro sports team that has won its league championship since 2000",
+          "answer": "Kansas City Royals",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV channel for kids",
+          "answer": "pbs",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a chemical element whose name ends in N, R, or E",
+          "answer": "alonikium",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a game you can play with a standard deck of cards",
+          "answer": "President",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a programming language or a fictional language",
+          "answer": "Cobalt",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+          "answer": "Cyprus",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "idi0tsammich",
       "score": null,
       "answers": null,
       "rank": null
