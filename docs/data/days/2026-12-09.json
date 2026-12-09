@@ -1,42 +1,308 @@
 {
   "date": "2026-12-09",
-  "prompts": [],
+  "prompts": [
+    "Name a watch brand",
+    "Name two countries that share a land border (like USA, Mexico)",
+    "Name an actor who played a protagonist in a movie released in theaters in 2026",
+    "Name a car model (like Honda Civic)",
+    "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+    "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+    "Name a player who’s played in a men’s or women’s FIFA World Cup"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "idi0tsammich",
+      "score": 495,
+      "answers": [
+        {
+          "prompt": "Name a watch brand",
+          "answer": "Burger King",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name two countries that share a land border (like USA, Mexico)",
+          "answer": "Italy and San Marino",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+          "answer": "Austin Abrams",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a car model (like Honda Civic)",
+          "answer": "Daewoo Lanos",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+          "answer": "Aaron Gillespie",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "answer": "French cuff shirt",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "answer": "Morgan Rogers",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 490,
+      "answers": [
+        {
+          "prompt": "Name a watch brand",
+          "answer": "Vaer",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name two countries that share a land border (like USA, Mexico)",
+          "answer": "Ivory Coast and Mali",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+          "answer": "Leo Woodall",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a car model (like Honda Civic)",
+          "answer": "Chrysler PT Cruiser",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+          "answer": "Jack Black",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "answer": "5-inch inseam",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "answer": "Gaël Clichy",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name a watch brand",
+          "answer": "Disney",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name two countries that share a land border (like USA, Mexico)",
+          "answer": "Eritrea and Ethiopia",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+          "answer": "Christian Bale",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a car model (like Honda Civic)",
+          "answer": "Mini Moke",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+          "answer": "Pete Best",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "answer": "Running shorts",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "answer": "Benny Feilhaber",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "deepseaman69",
+      "score": 380,
+      "answers": [
+        {
+          "prompt": "Name a watch brand",
+          "answer": "Tamagotchi",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name two countries that share a land border (like USA, Mexico)",
+          "answer": "du",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+          "answer": "Christian Bale",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a car model (like Honda Civic)",
+          "answer": "Lotus Elise",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+          "answer": "Song",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "answer": "Capri pants",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "answer": "Tim Ream",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 330,
+      "answers": [
+        {
+          "prompt": "Name a watch brand",
+          "answer": "Jaeger-LeCoultre",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name two countries that share a land border (like USA, Mexico)",
+          "answer": "Germany and Luxembourg",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+          "answer": "Robert Pattinson",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a car model (like Honda Civic)",
+          "answer": "McLaren F1",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+          "answer": "Nick Carter",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "answer": "Poet shirt",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "answer": "meg ripone",
+          "score": 0,
+          "tier": null
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "drewsolver",
+      "score": 180,
+      "answers": [
+        {
+          "prompt": "Name a watch brand",
+          "answer": "G-Shock",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name two countries that share a land border (like USA, Mexico)",
+          "answer": "China and Russia",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an actor who played a protagonist in a movie released in theaters in 2026",
+          "answer": "jeoj to",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a car model (like Honda Civic)",
+          "answer": "Daewoo Lanos",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a current or former member of a band or music group with 1M+ monthly listeners on Spotify",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a style of shirt, pants, or shorts (fabric alone doesn’t count)",
+          "answer": "Khakis",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a player who’s played in a men’s or women’s FIFA World Cup",
+          "answer": "Mohamed Salah",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 6
     }
   ]
 }
