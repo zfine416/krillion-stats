@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-11",
+  "prompts": [
+    "Name a person who lived before the year 1 AD",
+    "Name a country with a J, Q, X, or Z in its name",
+    "Name something with a built-in drain",
+    "Name an animal with at least 8 arms, legs, or tentacles in total",
+    "Name a type of paint (colors don’t count)",
+    "Name a man-made structure over 150 metres (about 492 feet) tall",
+    "Name a flower that naturally blooms yellow or white"
+  ],
+  "players": [
+    {
+      "username": "doctor_krill",
+      "score": 480,
+      "answers": [
+        {
+          "prompt": "Name a person who lived before the year 1 AD",
+          "answer": "Gad",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country with a J, Q, X, or Z in its name",
+          "answer": "Tajikistan",
+          "score": 100,
+          "tier": "krillion"
+        },
+        {
+          "prompt": "Name something with a built-in drain",
+          "answer": "Portable toilet",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+          "answer": "American octopus",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of paint (colors don’t count)",
+          "answer": "Turf paint",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a man-made structure over 150 metres (about 492 feet) tall",
+          "answer": "Chrysler Building",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a flower that naturally blooms yellow or white",
+          "answer": "Calla lily",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "username": "tom_danks",
+      "score": 330,
+      "answers": [
+        {
+          "prompt": "Name a person who lived before the year 1 AD",
+          "answer": "Archimedes",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with a J, Q, X, or Z in its name",
+          "answer": "Zambia",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something with a built-in drain",
+          "answer": "Tugboat",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+          "answer": "Cuttlefish",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of paint (colors don’t count)",
+          "answer": "Bathroom paint",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a man-made structure over 150 metres (about 492 feet) tall",
+          "answer": "emprie",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a flower that naturally blooms yellow or white",
+          "answer": "Squash",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "deepseaman69",
+      "score": 320,
+      "answers": [
+        {
+          "prompt": "Name a person who lived before the year 1 AD",
+          "answer": "Moses",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with a J, Q, X, or Z in its name",
+          "answer": "Tajikistan",
+          "score": 100,
+          "tier": "krillion"
+        },
+        {
+          "prompt": "Name something with a built-in drain",
+          "answer": "Swimming pool",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+          "answer": "Tarantula",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of paint (colors don’t count)",
+          "answer": "Glitter paint",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a man-made structure over 150 metres (about 492 feet) tall",
+          "answer": "Gateway Arch",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a flower that naturally blooms yellow or white",
+          "answer": "Daisy",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 295,
+      "answers": [
+        {
+          "prompt": "Name a person who lived before the year 1 AD",
+          "answer": "Adam",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with a J, Q, X, or Z in its name",
+          "answer": "qing",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something with a built-in drain",
+          "answer": "Bottle washer",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+          "answer": "Giant squid",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of paint (colors don’t count)",
+          "answer": "War paint",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a man-made structure over 150 metres (about 492 feet) tall",
+          "answer": "270 Park Avenue",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a flower that naturally blooms yellow or white",
+          "answer": "Chrysanthemum",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 265,
+      "answers": [
+        {
+          "prompt": "Name a person who lived before the year 1 AD",
+          "answer": "King David",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with a J, Q, X, or Z in its name",
+          "answer": "Jordan",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something with a built-in drain",
+          "answer": "Baptismal font",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+          "answer": "Baboon spider",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of paint (colors don’t count)",
+          "answer": "m",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a man-made structure over 150 metres (about 492 feet) tall",
+          "answer": "tower pis",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a flower that naturally blooms yellow or white",
+          "answer": "Peony",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "drewsolver",
+      "score": null,
+      "answers": null,
+      "rank": null
+    }
+  ]
+}
