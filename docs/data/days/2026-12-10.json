@@ -1,42 +1,308 @@
 {
   "date": "2026-12-10",
-  "prompts": [],
+  "prompts": [
+    "Name a fizzy drink",
+    "Name a city that ends in O",
+    "Name an electronic device you wear",
+    "Name an East Asian food or drink",
+    "Name something you rub or wipe your body with to get clean",
+    "Name a field of science",
+    "Name a game you can play without any equipment"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 495,
+      "answers": [
+        {
+          "prompt": "Name a fizzy drink",
+          "answer": "Big Wave",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a city that ends in O",
+          "answer": "Quantico",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an electronic device you wear",
+          "answer": "Wearable breast pump",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an East Asian food or drink",
+          "answer": "Scallion pancake",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you rub or wipe your body with to get clean",
+          "answer": "Exfoliating gel",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a field of science",
+          "answer": "Nuclear astrophysics",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a game you can play without any equipment",
+          "answer": "Ding dong ditch",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 470,
+      "answers": [
+        {
+          "prompt": "Name a fizzy drink",
+          "answer": "Bellini",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city that ends in O",
+          "answer": "Guantánamo",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an electronic device you wear",
+          "answer": "Wearable breast pump",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an East Asian food or drink",
+          "answer": "Bansh",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something you rub or wipe your body with to get clean",
+          "answer": "Charcoal",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a field of science",
+          "answer": "Planetary science",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a game you can play without any equipment",
+          "answer": "License plate game",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 420,
+      "answers": [
+        {
+          "prompt": "Name a fizzy drink",
+          "answer": "Moscow mule",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city that ends in O",
+          "answer": "Chango",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an electronic device you wear",
+          "answer": "Cochlear implant",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an East Asian food or drink",
+          "answer": "Stinky tofu",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you rub or wipe your body with to get clean",
+          "answer": "Exfoliating glove",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a field of science",
+          "answer": "Spectroscopy",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a game you can play without any equipment",
+          "answer": "Charades",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "drewsolver",
+      "score": 265,
+      "answers": [
+        {
+          "prompt": "Name a fizzy drink",
+          "answer": "Cel-Ray",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a city that ends in O",
+          "answer": "tonto",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an electronic device you wear",
+          "answer": "Insulin pump",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an East Asian food or drink",
+          "answer": "kao soi",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something you rub or wipe your body with to get clean",
+          "answer": "Washcloth",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a field of science",
+          "answer": "Nuclear physics",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a game you can play without any equipment",
+          "answer": "Manhunt",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "deepseaman69",
+      "score": 240,
+      "answers": [
+        {
+          "prompt": "Name a fizzy drink",
+          "answer": "Bloom Energy",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city that ends in O",
+          "answer": "Waterloo",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an electronic device you wear",
+          "answer": "Fitness tracker",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an East Asian food or drink",
+          "answer": "vietnamese",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something you rub or wipe your body with to get clean",
+          "answer": "Loofah",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a field of science",
+          "answer": "Sports science",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a game you can play without any equipment",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 240,
+      "answers": [
+        {
+          "prompt": "Name a fizzy drink",
+          "answer": "Polar Seltzer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city that ends in O",
+          "answer": "Malmö",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an electronic device you wear",
+          "answer": "Vibrating butt plug",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an East Asian food or drink",
+          "answer": "tao",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something you rub or wipe your body with to get clean",
+          "answer": "Flushable wipe",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a field of science",
+          "answer": "solar",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a game you can play without any equipment",
+          "answer": "speed walking",
+          "score": 0,
+          "tier": null
+        }
+      ],
+      "rank": 5
     }
   ]
 }
