@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-13",
+  "prompts": [
+    "Name a body part in the human digestive system",
+    "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+    "Name a brown or black sauce, dip, or condiment",
+    "Name a country that starts and ends with a consonant (Y counts)",
+    "Name an object with a hinge",
+    "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+    "Name something a chat app lets you do to a message before or after it’s sent"
+  ],
+  "players": [
+    {
+      "username": "doctor_krill",
+      "score": 470,
+      "answers": [
+        {
+          "prompt": "Name a body part in the human digestive system",
+          "answer": "Intestinal mucosa",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+          "answer": "Krill",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brown or black sauce, dip, or condiment",
+          "answer": "Black bean dip",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+          "answer": "Solomon Islands",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an object with a hinge",
+          "answer": "Musket",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+          "answer": "Bocce",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+          "answer": "Italics",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 410,
+      "answers": [
+        {
+          "prompt": "Name a body part in the human digestive system",
+          "answer": "Anal sphincter",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+          "answer": "Boar",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brown or black sauce, dip, or condiment",
+          "answer": "Mole",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an object with a hinge",
+          "answer": "Pet food container",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+          "answer": "Cheese wheel throwing",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+          "answer": "Italics",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name a body part in the human digestive system",
+          "answer": "Duodenum",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+          "answer": "Beluga",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brown or black sauce, dip, or condiment",
+          "answer": "Worcestershire sauce",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+          "answer": "Benin",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an object with a hinge",
+          "answer": "Baby bouncer",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+          "answer": "Shooting",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+          "answer": "Unsend",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "deepseaman69",
+      "score": 190,
+      "answers": [
+        {
+          "prompt": "Name a body part in the human digestive system",
+          "answer": "Colon",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+          "answer": "Whale shark",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a brown or black sauce, dip, or condiment",
+          "answer": "Worcestershire sauce",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an object with a hinge",
+          "answer": "Cabinet",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+          "answer": "Curling",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+          "answer": "Dislike",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "drewsolver",
+      "score": null,
+      "answers": null,
+      "rank": null
+    },
+    {
+      "username": "tom_danks",
+      "score": null,
+      "answers": null,
+      "rank": null
+    }
+  ]
+}
