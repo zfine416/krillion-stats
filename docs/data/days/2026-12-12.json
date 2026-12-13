@@ -1,42 +1,308 @@
 {
   "date": "2026-12-12",
-  "prompts": [],
+  "prompts": [
+    "Name an app that shows your location on a map",
+    "Name something a waiter brings to your table other than food or drinks",
+    "Name something designed to be swung by hand",
+    "Name a country entirely south of the equator",
+    "Name a kind of suit you can wear",
+    "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+    "Name an action movie (1,000+ IMDb votes)"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 490,
+      "answers": [
+        {
+          "prompt": "Name an app that shows your location on a map",
+          "answer": "Resy",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something a waiter brings to your table other than food or drinks",
+          "answer": "Purse stool",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something designed to be swung by hand",
+          "answer": "Electric fly swatter",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country entirely south of the equator",
+          "answer": "Mauritius",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a kind of suit you can wear",
+          "answer": "Beekeeping suit",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "answer": "Lychee",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an action movie (1,000+ IMDb votes)",
+          "answer": "Replicas",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 350,
+      "answers": [
+        {
+          "prompt": "Name an app that shows your location on a map",
+          "answer": "Strava",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something a waiter brings to your table other than food or drinks",
+          "answer": "Crumber",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something designed to be swung by hand",
+          "answer": "Fly swatter",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country entirely south of the equator",
+          "answer": "Tanzania",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a kind of suit you can wear",
+          "answer": "Sweatsuit",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "answer": "Avocado",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an action movie (1,000+ IMDb votes)",
+          "answer": "Keanu",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 2
     },
     {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "drewsolver",
+      "score": 335,
+      "answers": [
+        {
+          "prompt": "Name an app that shows your location on a map",
+          "answer": "Citi Bike",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something a waiter brings to your table other than food or drinks",
+          "answer": "Receipt",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something designed to be swung by hand",
+          "answer": "Morning star",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country entirely south of the equator",
+          "answer": "Argentina",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a kind of suit you can wear",
+          "answer": "Costume suit",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "answer": "Durian",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an action movie (1,000+ IMDb votes)",
+          "answer": "Kung Pow! Enter the Fist",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 305,
+      "answers": [
+        {
+          "prompt": "Name an app that shows your location on a map",
+          "answer": "Redfin",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something a waiter brings to your table other than food or drinks",
+          "answer": "Napkin",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name something designed to be swung by hand",
+          "answer": "Pickaxe",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country entirely south of the equator",
+          "answer": "Lesotho",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a kind of suit you can wear",
+          "answer": "Hazmat suit",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "answer": "Lychee",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an action movie (1,000+ IMDb votes)",
+          "answer": "Star Wars: The Clone Wars",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "deepseaman69",
+      "score": 250,
+      "answers": [
+        {
+          "prompt": "Name an app that shows your location on a map",
+          "answer": "Strava",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something a waiter brings to your table other than food or drinks",
+          "answer": "Napkin",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name something designed to be swung by hand",
+          "answer": "teether ball",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a country entirely south of the equator",
+          "answer": "Botswana",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a kind of suit you can wear",
+          "answer": "Three-piece suit",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "answer": "Mangosteen",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an action movie (1,000+ IMDb votes)",
+          "answer": "Green Lantern",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 250,
+      "answers": [
+        {
+          "prompt": "Name an app that shows your location on a map",
+          "answer": "Grindr",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something a waiter brings to your table other than food or drinks",
+          "answer": "Tablecloth",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something designed to be swung by hand",
+          "answer": "Mallet",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country entirely south of the equator",
+          "answer": "angui",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a kind of suit you can wear",
+          "answer": "Birthday suit",
+          "score": 15,
+          "tier": "tooclever"
+        },
+        {
+          "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+          "answer": "aftican",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an action movie (1,000+ IMDb votes)",
+          "answer": "Under Siege 2: Dark Territory",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 5
     }
   ]
 }
