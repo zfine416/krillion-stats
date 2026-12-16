@@ -1,42 +1,308 @@
 {
   "date": "2026-12-15",
-  "prompts": [],
+  "prompts": [
+    "Name something designed to spray water",
+    "Name a movie where the main character is female (1,000+ IMDb votes)",
+    "Name a way to move on foot",
+    "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+    "Name an animal with spots or stripes",
+    "Name a fictional restaurant, café, or bar",
+    "Name something that physically retracts"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 495,
+      "answers": [
+        {
+          "prompt": "Name something designed to spray water",
+          "answer": "Spray mop",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "answer": "Challengers",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a way to move on foot",
+          "answer": "Grapevine",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+          "answer": "Oneida",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an animal with spots or stripes",
+          "answer": "Striped bass",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional restaurant, café, or bar",
+          "answer": "The Flagship",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that physically retracts",
+          "answer": "Quadriceps",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 390,
+      "answers": [
+        {
+          "prompt": "Name something designed to spray water",
+          "answer": "Water flosser",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "answer": "Star Wars: The Clone Wars",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a way to move on foot",
+          "answer": "Crab walk",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+          "answer": "Cherokee",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with spots or stripes",
+          "answer": "Hyena",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fictional restaurant, café, or bar",
+          "answer": "The Rusty Anchor",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that physically retracts",
+          "answer": "Claw machine",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "drewsolver",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name something designed to spray water",
+          "answer": "Whale blowhole",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "answer": "Under the Skin",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a way to move on foot",
+          "answer": "Shuffle",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+          "answer": "Farsi",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an animal with spots or stripes",
+          "answer": "Newt",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional restaurant, café, or bar",
+          "answer": "Double R Diner",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that physically retracts",
+          "answer": "Anus",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name something designed to spray water",
+          "answer": "Snow cannon",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "answer": "Little Women",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a way to move on foot",
+          "answer": "Crab walk",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+          "answer": "Jamaican Patois",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with spots or stripes",
+          "answer": "Tarantula",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional restaurant, café, or bar",
+          "answer": "Paddy's Pub",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that physically retracts",
+          "answer": "Squid tentacles",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "deepseaman69",
+      "score": 355,
+      "answers": [
+        {
+          "prompt": "Name something designed to spray water",
+          "answer": "Mister",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "answer": "Legally Blonde 2: Red, White & Blonde",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a way to move on foot",
+          "answer": "Hop",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+          "answer": "Kazakh",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with spots or stripes",
+          "answer": "Siberian tiger",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional restaurant, café, or bar",
+          "answer": "Murphy's",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that physically retracts",
+          "answer": "Penis",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 305,
+      "answers": [
+        {
+          "prompt": "Name something designed to spray water",
+          "answer": "Handheld shower",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+          "answer": "Erin Brockovich",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a way to move on foot",
+          "answer": "Skip",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+          "answer": "Swahili",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an animal with spots or stripes",
+          "answer": "Hyena",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fictional restaurant, café, or bar",
+          "answer": "Tom's Diner",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that physically retracts",
+          "answer": "Pop-up camper roof",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 6
     }
   ]
 }
