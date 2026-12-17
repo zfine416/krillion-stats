@@ -1,27 +1,164 @@
 {
   "date": "2026-12-17",
-  "prompts": [],
+  "prompts": [
+    "Name a movie with aliens in it (1,000+ IMDb votes)",
+    "Name something that’s naturally pink",
+    "Name a city or town that starts with B",
+    "Name something that gets shorter as you use it up (no food)",
+    "Name a one-word food or drink that ends in I",
+    "Name a type of artwork",
+    "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 470,
+      "answers": [
+        {
+          "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+          "answer": "Bugonia",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that’s naturally pink",
+          "answer": "Calla lily",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town that starts with B",
+          "answer": "Bohemia",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that gets shorter as you use it up (no food)",
+          "answer": "Paint stick",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a one-word food or drink that ends in I",
+          "answer": "Chimichurri",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of artwork",
+          "answer": "Courtroom sketch",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+          "answer": "Offensive rating",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "deepseaman69",
+      "score": 365,
+      "answers": [
+        {
+          "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+          "answer": "E.T. the Extra-Terrestrial",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name something that’s naturally pink",
+          "answer": "Skin",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a city or town that starts with B",
+          "answer": "Brookeville",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that gets shorter as you use it up (no food)",
+          "answer": "Joint",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a one-word food or drink that ends in I",
+          "answer": "Capellini",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of artwork",
+          "answer": "Action painting",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+          "answer": "Left on base",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "idi0tsammich",
+      "score": 325,
+      "answers": [
+        {
+          "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+          "answer": "Attack the Block",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that’s naturally pink",
+          "answer": "Himalayan salt",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town that starts with B",
+          "answer": "Belmore",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that gets shorter as you use it up (no food)",
+          "answer": "Tape",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a one-word food or drink that ends in I",
+          "answer": "Bucatini",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of artwork",
+          "answer": "Watercolor",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+          "answer": "pac",
+          "score": 0,
+          "tier": null
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
