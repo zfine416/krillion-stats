@@ -60,6 +60,104 @@
       "rank": 1
     },
     {
+      "username": "drewsolver",
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+          "answer": "Under the Skin",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that’s naturally pink",
+          "answer": "Paw pads",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town that starts with B",
+          "answer": "Bengaluru",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that gets shorter as you use it up (no food)",
+          "answer": "Parchment paper",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a one-word food or drink that ends in I",
+          "answer": "Fizzi",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of artwork",
+          "answer": "Nude",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+          "answer": "Exit velocity",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "tom_danks",
+      "score": 390,
+      "answers": [
+        {
+          "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+          "answer": "Star Wars: The Clone Wars",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that’s naturally pink",
+          "answer": "Eyelids",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town that starts with B",
+          "answer": "Brookhaven",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that gets shorter as you use it up (no food)",
+          "answer": "String",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a one-word food or drink that ends in I",
+          "answer": "Poppi",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of artwork",
+          "answer": "Food art",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+          "answer": "Batting average on balls in play",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
       "username": "deepseaman69",
       "score": 365,
       "answers": [
@@ -106,7 +204,7 @@
           "tier": "rare"
         }
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "username": "idi0tsammich",
@@ -155,25 +253,56 @@
           "tier": null
         }
       ],
-      "rank": 3
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "rank": 5
     },
     {
       "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 300,
+      "answers": [
+        {
+          "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+          "answer": "Paul",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that’s naturally pink",
+          "answer": "Vulva",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a city or town that starts with B",
+          "answer": "berghain",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something that gets shorter as you use it up (no food)",
+          "answer": "Pencil lead",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a one-word food or drink that ends in I",
+          "answer": "Daiquiri",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of artwork",
+          "answer": "Crypto art",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+          "answer": "Wickets",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 6
     }
   ]
 }
