@@ -1,18 +1,161 @@
 {
   "date": "2026-12-18",
-  "prompts": [],
+  "prompts": [
+    "Name a job where you perform for a live audience",
+    "Name a fictional monkey, ape, or other non-human primate",
+    "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+    "Name a country with exactly two A’s in its name",
+    "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+    "Name a TV show based on a book or comic (no manga)",
+    "Name a fruit with a four- or five-letter name"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "doctor_krill",
+      "score": 440,
+      "answers": [
+        {
+          "prompt": "Name a job where you perform for a live audience",
+          "answer": "Hurdler",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a fictional monkey, ape, or other non-human primate",
+          "answer": "Diddy Kong",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+          "answer": "Sweet onion teriyaki sauce",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with exactly two A’s in its name",
+          "answer": "Malawi",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+          "answer": "Ring Concierge",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show based on a book or comic (no manga)",
+          "answer": "Watchmen",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fruit with a four- or five-letter name",
+          "answer": "Lichi",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
-      "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "deepseaman69",
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name a job where you perform for a live audience",
+          "answer": "Mime",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fictional monkey, ape, or other non-human primate",
+          "answer": "Dunston",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+          "answer": "Strawberry cream cold foam",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country with exactly two A’s in its name",
+          "answer": "Angola",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+          "answer": "Gucci",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a TV show based on a book or comic (no manga)",
+          "answer": "NightMan",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a fruit with a four- or five-letter name",
+          "answer": "Steen",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 355,
+      "answers": [
+        {
+          "prompt": "Name a job where you perform for a live audience",
+          "answer": "Conductor",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional monkey, ape, or other non-human primate",
+          "answer": "AiAi",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+          "answer": "Cold foam",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with exactly two A’s in its name",
+          "answer": "albania",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+          "answer": "MZ Wallace",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show based on a book or comic (no manga)",
+          "answer": "Slow Horses",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fruit with a four- or five-letter name",
+          "answer": "Cham",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "drewsolver",
@@ -22,12 +165,6 @@
     },
     {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
       "score": null,
       "answers": null,
       "rank": null
