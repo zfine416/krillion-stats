@@ -158,6 +158,55 @@
       "rank": 3
     },
     {
+      "username": "tom_danks",
+      "score": 310,
+      "answers": [
+        {
+          "prompt": "Name a job where you perform for a live audience",
+          "answer": "Esports player",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional monkey, ape, or other non-human primate",
+          "answer": "Diddy Kong",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+          "answer": "Pinto beans",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with exactly two A’s in its name",
+          "answer": "Saint Lucia",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+          "answer": "Disney",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show based on a book or comic (no manga)",
+          "answer": "Watchmen",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fruit with a four- or five-letter name",
+          "answer": "Apple",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "username": "drewsolver",
       "score": null,
       "answers": null,
@@ -165,12 +214,6 @@
     },
     {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
       "score": null,
       "answers": null,
       "rank": null
