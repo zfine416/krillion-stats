@@ -109,6 +109,55 @@
       "rank": 2
     },
     {
+      "username": "idi0tsammich",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name a job where you perform for a live audience",
+          "answer": "Lawyer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional monkey, ape, or other non-human primate",
+          "answer": "Gordy",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+          "answer": "Coconut",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with exactly two A’s in its name",
+          "answer": "Bahrain",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+          "answer": "Balenciaga",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a TV show based on a book or comic (no manga)",
+          "answer": "True Blood",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fruit with a four- or five-letter name",
+          "answer": "Kiwi",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 3
+    },
+    {
       "username": "licensetokrill69",
       "score": 355,
       "answers": [
@@ -155,7 +204,7 @@
           "tier": "deepcut"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "username": "tom_danks",
@@ -204,16 +253,10 @@
           "tier": "plankton"
         }
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
       "score": null,
       "answers": null,
       "rank": null
