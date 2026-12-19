@@ -1,42 +1,308 @@
 {
   "date": "2026-12-19",
-  "prompts": [],
+  "prompts": [
+    "Name something you squeeze to use",
+    "Name a button on a calculator",
+    "Name something that uses ink (excluding paper and printed materials)",
+    "Name a type of salt or sugar used in food",
+    "Name a country with under 20 million people that isn’t an island nation",
+    "Name an animal with a two-syllable name",
+    "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name something you squeeze to use",
+          "answer": "Face wash",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a button on a calculator",
+          "answer": "Right parenthesis",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that uses ink (excluding paper and printed materials)",
+          "answer": "Inkjet printer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of salt or sugar used in food",
+          "answer": "Dead Sea salt",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with under 20 million people that isn’t an island nation",
+          "answer": "Tajikistan",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an animal with a two-syllable name",
+          "answer": "Gopher",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+          "answer": "Bullet Train",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name something you squeeze to use",
+          "answer": "Caulk",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a button on a calculator",
+          "answer": "Tangent",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that uses ink (excluding paper and printed materials)",
+          "answer": "Ink-based 3D printer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of salt or sugar used in food",
+          "answer": "Spring salt",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country with under 20 million people that isn’t an island nation",
+          "answer": "Bolivia",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with a two-syllable name",
+          "answer": "Spaniel",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+          "answer": "The 'Burbs",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name something you squeeze to use",
+          "answer": "Mop",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a button on a calculator",
+          "answer": "Integer division",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that uses ink (excluding paper and printed materials)",
+          "answer": "Cuttlefish",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of salt or sugar used in food",
+          "answer": "Golden sugar",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with under 20 million people that isn’t an island nation",
+          "answer": "San Marino",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with a two-syllable name",
+          "answer": "Crayfish",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+          "answer": "Easy A",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "username": "drewsolver",
+      "score": 310,
+      "answers": [
+        {
+          "prompt": "Name something you squeeze to use",
+          "answer": "Stress ball",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a button on a calculator",
+          "answer": "Cosine",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that uses ink (excluding paper and printed materials)",
+          "answer": "Octopus",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of salt or sugar used in food",
+          "answer": "Kala namak",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with under 20 million people that isn’t an island nation",
+          "answer": "Bosnia and Herzegovina",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with a two-syllable name",
+          "answer": "Marmot",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+          "answer": "Kinds of Kindness",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 280,
+      "answers": [
+        {
+          "prompt": "Name something you squeeze to use",
+          "answer": "Fabric refresher",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a button on a calculator",
+          "answer": "Sine",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that uses ink (excluding paper and printed materials)",
+          "answer": "Quill pen",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of salt or sugar used in food",
+          "answer": "Monosodium glutamate",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with under 20 million people that isn’t an island nation",
+          "answer": "Chile",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an animal with a two-syllable name",
+          "answer": "Panda",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+          "answer": "Lara Croft: Tomb Raider – The Cradle of Life",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "deepseaman69",
+      "score": 245,
+      "answers": [
+        {
+          "prompt": "Name something you squeeze to use",
+          "answer": "Mayonnaise",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a button on a calculator",
+          "answer": "Log",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that uses ink (excluding paper and printed materials)",
+          "answer": "Printer",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a type of salt or sugar used in food",
+          "answer": "Garlic salt",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with under 20 million people that isn’t an island nation",
+          "answer": "Tajikistan",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an animal with a two-syllable name",
+          "answer": "african allgiaot",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+          "answer": "Moneyball",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 6
     }
   ]
 }
