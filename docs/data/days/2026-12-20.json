@@ -1,39 +1,262 @@
 {
   "date": "2026-12-20",
-  "prompts": [],
+  "prompts": [
+    "Name a seafood dish",
+    "Name an app with green in its icon",
+    "Name a sport played with a ball smaller than a soccer ball",
+    "Name a city or town in Canada, Australia or New Zealand",
+    "Name something designed to be used once and thrown away",
+    "Name a real-world spoken language that starts with a vowel",
+    "Name an app or product by Google, Microsoft or Adobe"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "idi0tsammich",
+      "score": 435,
+      "answers": [
+        {
+          "prompt": "Name a seafood dish",
+          "answer": "Zuppa di cozze",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an app with green in its icon",
+          "answer": "Naya",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sport played with a ball smaller than a soccer ball",
+          "answer": "Jai alai",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town in Canada, Australia or New Zealand",
+          "answer": "Moruya",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something designed to be used once and thrown away",
+          "answer": "COVID-19 test",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a real-world spoken language that starts with a vowel",
+          "answer": "Indonesian",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an app or product by Google, Microsoft or Adobe",
+          "answer": "Microsoft Copilot",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
     },
     {
-      "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "deepseaman69",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name a seafood dish",
+          "answer": "Clam bake",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an app with green in its icon",
+          "answer": "GuitarTuna",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sport played with a ball smaller than a soccer ball",
+          "answer": "Padel",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town in Canada, Australia or New Zealand",
+          "answer": "Geelong",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something designed to be used once and thrown away",
+          "answer": "Floss pick",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a real-world spoken language that starts with a vowel",
+          "answer": "Uzbek",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an app or product by Google, Microsoft or Adobe",
+          "answer": "Google Sheets",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name a seafood dish",
+          "answer": "Lobster thermidor",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an app with green in its icon",
+          "answer": "ParkMobile",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sport played with a ball smaller than a soccer ball",
+          "answer": "Pool",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a city or town in Canada, Australia or New Zealand",
+          "answer": "Saskatoon",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something designed to be used once and thrown away",
+          "answer": "Epinephrine auto-injector",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a real-world spoken language that starts with a vowel",
+          "answer": "Armenian",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an app or product by Google, Microsoft or Adobe",
+          "answer": "Google Glass",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "tom_danks",
+      "score": 355,
+      "answers": [
+        {
+          "prompt": "Name a seafood dish",
+          "answer": "Ceviche",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an app with green in its icon",
+          "answer": "App Store app id6738704169",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sport played with a ball smaller than a soccer ball",
+          "answer": "Hurling",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town in Canada, Australia or New Zealand",
+          "answer": "Tasman",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something designed to be used once and thrown away",
+          "answer": "Pimple patch",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a real-world spoken language that starts with a vowel",
+          "answer": "Urdu",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an app or product by Google, Microsoft or Adobe",
+          "answer": "Google Glass",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 305,
+      "answers": [
+        {
+          "prompt": "Name a seafood dish",
+          "answer": "Shanghai smoked fish",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an app with green in its icon",
+          "answer": "Shopify",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sport played with a ball smaller than a soccer ball",
+          "answer": "American handball",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a city or town in Canada, Australia or New Zealand",
+          "answer": "Edmonton",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something designed to be used once and thrown away",
+          "answer": "Sanitary pad",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a real-world spoken language that starts with a vowel",
+          "answer": "Arabic",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name an app or product by Google, Microsoft or Adobe",
+          "answer": "Microsoft Paint",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "doctor_krill",
       "score": null,
       "answers": null,
       "rank": null
