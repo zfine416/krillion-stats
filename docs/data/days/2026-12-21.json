@@ -1,33 +1,213 @@
 {
   "date": "2026-12-21",
-  "prompts": [],
+  "prompts": [
+    "Name something you pick up by its handle",
+    "Name a job that ends in -ist",
+    "Name a device designed to heat something up",
+    "Name a country that ranks in its continent’s top 5 by population",
+    "Name a playing position in any professional sport (playing styles don't count)",
+    "Name something you fill with water before using it",
+    "Name a movie where the main character's name is in the title (1,000+ IMDb votes)"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 440,
+      "answers": [
+        {
+          "prompt": "Name something you pick up by its handle",
+          "answer": "Electric kettle",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a job that ends in -ist",
+          "answer": "Growth marketing specialist",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a device designed to heat something up",
+          "answer": "Electric kettle",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country that ranks in its continent’s top 5 by population",
+          "answer": "Solomon Islands",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+          "answer": "Setter",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you fill with water before using it",
+          "answer": "Water flosser",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+          "answer": "You, Me and Dupree",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "deepseaman69",
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name something you pick up by its handle",
+          "answer": "French press",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a job that ends in -ist",
+          "answer": "Botanist",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a device designed to heat something up",
+          "answer": "Heated towel rail",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country that ranks in its continent’s top 5 by population",
+          "answer": "Colombia",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+          "answer": "Right wing-back",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you fill with water before using it",
+          "answer": "French press",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+          "answer": "Bill",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 410,
+      "answers": [
+        {
+          "prompt": "Name something you pick up by its handle",
+          "answer": "mini driver",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a job that ends in -ist",
+          "answer": "Options specialist",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a device designed to heat something up",
+          "answer": "Bottle warmer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country that ranks in its continent’s top 5 by population",
+          "answer": "Bangladesh",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+          "answer": "Punter",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you fill with water before using it",
+          "answer": "Bottle washer",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+          "answer": "There's Something About Mary",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "licensetokrill69",
+      "score": 305,
+      "answers": [
+        {
+          "prompt": "Name something you pick up by its handle",
+          "answer": "Kettlebell",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a job that ends in -ist",
+          "answer": "Marine biologist",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a device designed to heat something up",
+          "answer": "Bunsen burner",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country that ranks in its continent’s top 5 by population",
+          "answer": "Brazil",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+          "answer": "Bowler",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you fill with water before using it",
+          "answer": "Bottle washer",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+          "answer": "Balto",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
