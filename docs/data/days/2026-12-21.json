@@ -11,6 +11,55 @@
   ],
   "players": [
     {
+      "username": "tom_danks",
+      "score": 465,
+      "answers": [
+        {
+          "prompt": "Name something you pick up by its handle",
+          "answer": "Leaf blower",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a job that ends in -ist",
+          "answer": "Spectrometrist",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a device designed to heat something up",
+          "answer": "Tankless coil",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country that ranks in its continent’s top 5 by population",
+          "answer": "Nigeria",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+          "answer": "Inverted full-back",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something you fill with water before using it",
+          "answer": "Ballast tank",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+          "answer": "Air Bud: Golden Receiver",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
+    },
+    {
       "username": "doctor_krill",
       "score": 440,
       "answers": [
@@ -57,7 +106,7 @@
           "tier": "rare"
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "username": "deepseaman69",
@@ -106,7 +155,7 @@
           "tier": "deepcut"
         }
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "username": "idi0tsammich",
@@ -155,7 +204,56 @@
           "tier": "rare"
         }
       ],
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "username": "drewsolver",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name something you pick up by its handle",
+          "answer": "Katana",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a job that ends in -ist",
+          "answer": "Kinesiologist",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a device designed to heat something up",
+          "answer": "Toy oven",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country that ranks in its continent’s top 5 by population",
+          "answer": "Indonesia",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+          "answer": "Linebacker",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something you fill with water before using it",
+          "answer": "Vaporizer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie where the main character's name is in the title (1,000+ IMDb votes)",
+          "answer": "Fred: The Movie",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
     },
     {
       "username": "licensetokrill69",
@@ -204,19 +302,7 @@
           "tier": "rare"
         }
       ],
-      "rank": 4
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "rank": 6
     }
   ]
 }
