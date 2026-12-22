@@ -1,42 +1,308 @@
 {
   "date": "2026-12-22",
-  "prompts": [],
+  "prompts": [
+    "Name a dessert with a one-word name",
+    "Name a fictional couple (like Romeo and Juliet)",
+    "Name a publicly traded company",
+    "Name a living bird smaller than a chicken",
+    "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+    "Name something that has layers",
+    "Name one of the world’s 100 most populous cities (by the UN)"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 495,
+      "answers": [
+        {
+          "prompt": "Name a dessert with a one-word name",
+          "answer": "Babka",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional couple (like Romeo and Juliet)",
+          "answer": "Seth and Jules",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a publicly traded company",
+          "answer": "NextEra Energy",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a living bird smaller than a chicken",
+          "answer": "Homing Pigeon",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+          "answer": "Heated Rivalry",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that has layers",
+          "answer": "Prefrontal cortex",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "answer": "Cape Town",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 495,
+      "answers": [
+        {
+          "prompt": "Name a dessert with a one-word name",
+          "answer": "Affogato",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional couple (like Romeo and Juliet)",
+          "answer": "Beth and Rip",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a publicly traded company",
+          "answer": "BGC Group",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a living bird smaller than a chicken",
+          "answer": "Yellow-breasted Warbler",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+          "answer": "Invincible",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that has layers",
+          "answer": "Plexiglass",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "answer": "Nairobi",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 465,
+      "answers": [
+        {
+          "prompt": "Name a dessert with a one-word name",
+          "answer": "Affogato",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional couple (like Romeo and Juliet)",
+          "answer": "Tony and Carmela",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a publicly traded company",
+          "answer": "Supernus",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a living bird smaller than a chicken",
+          "answer": "Australasian Bittern",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+          "answer": "Undeclared",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that has layers",
+          "answer": "Quilt",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "answer": "Rio de Janeiro",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "drewsolver",
+      "score": 300,
+      "answers": [
+        {
+          "prompt": "Name a dessert with a one-word name",
+          "answer": "Chipwich",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a fictional couple (like Romeo and Juliet)",
+          "answer": "sev",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a publicly traded company",
+          "answer": "Reddit",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a living bird smaller than a chicken",
+          "answer": "Quail",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+          "answer": "Fullmetal Alchemist: Brotherhood",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that has layers",
+          "answer": "Magic bar",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "answer": "Jakarta",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "deepseaman69",
+      "score": 270,
+      "answers": [
+        {
+          "prompt": "Name a dessert with a one-word name",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a fictional couple (like Romeo and Juliet)",
+          "answer": "Fred and Wilma",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a publicly traded company",
+          "answer": "EchoStar",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a living bird smaller than a chicken",
+          "answer": "Mallard",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something that has layers",
+          "answer": "Rainbow cookie",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "answer": "Cairo",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
     },
     {
       "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 220,
+      "answers": [
+        {
+          "prompt": "Name a dessert with a one-word name",
+          "answer": "Tiramisu",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a fictional couple (like Romeo and Juliet)",
+          "answer": "Shrek and Fiona",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a publicly traded company",
+          "answer": "Subaru",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a living bird smaller than a chicken",
+          "answer": "Cockatoo",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+          "answer": "Kim Possible",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that has layers",
+          "answer": "Tiramisu",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+          "answer": "Mexico City",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 6
     }
   ]
 }
