@@ -1,33 +1,213 @@
 {
   "date": "2026-12-23",
-  "prompts": [],
+  "prompts": [
+    "Name a Christmas song or carol",
+    "Name something you trim",
+    "Name a country that has a coastline and isn’t an island nation",
+    "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+    "Name a TV show where the main character is female (1,000+ IMDb votes)",
+    "Name a word for someone in a particular age group (like toddler)",
+    "Name something animals can do that people can’t (natural abilities, like breathing underwater)"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "idi0tsammich",
+      "score": 515,
+      "answers": [
+        {
+          "prompt": "Name a Christmas song or carol",
+          "answer": "Merry Christmas, I Love You",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something you trim",
+          "answer": "Lignum vitae",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country that has a coastline and isn’t an island nation",
+          "answer": "Bosnia and Herzegovina",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+          "answer": "Bullet Bar",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+          "answer": "Furious",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a word for someone in a particular age group (like toddler)",
+          "answer": "Superboomer",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+          "answer": "Shed their skin",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 385,
+      "answers": [
+        {
+          "prompt": "Name a Christmas song or carol",
+          "answer": "I'll Be Home for Christmas",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something you trim",
+          "answer": "Pork rib bones",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country that has a coastline and isn’t an island nation",
+          "answer": "Togo",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+          "answer": "Barre",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+          "answer": "War",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a word for someone in a particular age group (like toddler)",
+          "answer": "Baby boomer",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+          "answer": "Echolocate",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "licensetokrill69",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name a Christmas song or carol",
+          "answer": "Jolly Old Saint Nicholas",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something you trim",
+          "answer": "Chia Pet",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country that has a coastline and isn’t an island nation",
+          "answer": "Palestine",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+          "answer": "Milka",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+          "answer": "The Legend of Korra",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a word for someone in a particular age group (like toddler)",
+          "answer": "Gen Beta",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+          "answer": "Chew cud",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "deepseaman69",
+      "score": 335,
+      "answers": [
+        {
+          "prompt": "Name a Christmas song or carol",
+          "answer": "Christmas Tree Farm",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you trim",
+          "answer": "Pubic hair",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country that has a coastline and isn’t an island nation",
+          "answer": "Palestine",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+          "answer": "Mashed potato bar",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+          "answer": "Sonny with a Chance",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a word for someone in a particular age group (like toddler)",
+          "answer": "Tween",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+          "answer": "Echolocate",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
