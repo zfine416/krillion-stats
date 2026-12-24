@@ -1,27 +1,164 @@
 {
   "date": "2026-12-24",
-  "prompts": [],
+  "prompts": [
+    "Name a chewy candy",
+    "Name a sport that ends in -ing",
+    "Name a room or area in a hospital",
+    "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+    "Name something you apply with a brush",
+    "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+    "Name a job where you visit people’s homes to provide a service"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 445,
+      "answers": [
+        {
+          "prompt": "Name a chewy candy",
+          "answer": "Scandinavian Swimmers",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sport that ends in -ing",
+          "answer": "Hurdling",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a room or area in a hospital",
+          "answer": "Ambulance bay",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+          "answer": "Leonidas",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you apply with a brush",
+          "answer": "Fingerprint powder",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "answer": "Zingai",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "answer": "Mobile dog groomer",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "idi0tsammich",
+      "score": 310,
+      "answers": [
+        {
+          "prompt": "Name a chewy candy",
+          "answer": "Twizzlers Pull 'n' Peel",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sport that ends in -ing",
+          "answer": "Chess boxing",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a room or area in a hospital",
+          "answer": "Chapel",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+          "answer": "Billy Costigan",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you apply with a brush",
+          "answer": "Shaving cream",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "answer": "Bethlehem",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "answer": "Financial advisor",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "deepseaman69",
+      "score": 270,
+      "answers": [
+        {
+          "prompt": "Name a chewy candy",
+          "answer": "Charleston Chew",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a sport that ends in -ing",
+          "answer": "Fencing",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a room or area in a hospital",
+          "answer": "Bathroom",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+          "answer": "Primrose Everdeen",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something you apply with a brush",
+          "answer": "Face mask",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "answer": "Judea",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "answer": "Missionary",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
