@@ -60,6 +60,153 @@
       "rank": 1
     },
     {
+      "username": "tom_danks",
+      "score": 385,
+      "answers": [
+        {
+          "prompt": "Name a chewy candy",
+          "answer": "Hi-Chew",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a sport that ends in -ing",
+          "answer": "Mud bogging",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a room or area in a hospital",
+          "answer": "Triage",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+          "answer": "Plo Koon",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you apply with a brush",
+          "answer": "Bathroom paint",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "answer": "England",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "answer": "Escort",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "drewsolver",
+      "score": 340,
+      "answers": [
+        {
+          "prompt": "Name a chewy candy",
+          "answer": "Nerds Rope",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sport that ends in -ing",
+          "answer": "Tobogganing",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a room or area in a hospital",
+          "answer": "Playroom",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+          "answer": "Don Fanucci",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you apply with a brush",
+          "answer": "Sauce",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "answer": "Jerusalem",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "answer": "Hospice aide",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 330,
+      "answers": [
+        {
+          "prompt": "Name a chewy candy",
+          "answer": "Sour straws",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sport that ends in -ing",
+          "answer": "Hunting",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a room or area in a hospital",
+          "answer": "Postpartum unit",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+          "answer": "Alec Trevelyan",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you apply with a brush",
+          "answer": "Barbecue sauce",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+          "answer": "Solomon's Temple",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a job where you visit people’s homes to provide a service",
+          "answer": "Escort",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "username": "idi0tsammich",
       "score": 310,
       "answers": [
@@ -106,7 +253,7 @@
           "tier": "rare"
         }
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "username": "deepseaman69",
@@ -155,25 +302,7 @@
           "tier": "rare"
         }
       ],
-      "rank": 3
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "rank": 6
     }
   ]
 }
