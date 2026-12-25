@@ -1,12 +1,161 @@
 {
   "date": "2026-12-25",
-  "prompts": [],
+  "prompts": [
+    "Name a Christmas film",
+    "Name an app with red in its icon",
+    "Name a sea, gulf or bay",
+    "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+    "Name a type of place you pay to temporarily stay overnight",
+    "Name something people get removed by a doctor or dentist (no external objects)",
+    "Name a country whose name contains at least 2 letters from the word “snow”."
+  ],
   "players": [
     {
       "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 420,
+      "answers": [
+        {
+          "prompt": "Name a Christmas film",
+          "answer": "Max",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an app with red in its icon",
+          "answer": "StudFinder",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sea, gulf or bay",
+          "answer": "San Francisco Bay",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+          "answer": "Borscht",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of place you pay to temporarily stay overnight",
+          "answer": "Camping pod",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+          "answer": "Tooth nerve",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
+          "answer": "Turkmenistan",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name a Christmas film",
+          "answer": "Jingle All the Way 2",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an app with red in its icon",
+          "answer": "Marble Master",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sea, gulf or bay",
+          "answer": "Byron Bay",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+          "answer": "Port",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of place you pay to temporarily stay overnight",
+          "answer": "Airport hotel",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+          "answer": "Abscess",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
+          "answer": "Solomon Islands",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name a Christmas film",
+          "answer": "Die Hard 2",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an app with red in its icon",
+          "answer": "DoorDash",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a sea, gulf or bay",
+          "answer": "Bellport Bay",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+          "answer": "Clams",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of place you pay to temporarily stay overnight",
+          "answer": "Truck stop",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+          "answer": "Gallbladder",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a country whose name contains at least 2 letters from the word “snow”.",
+          "answer": "Saint Kitts and Nevis",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "doctor_krill",
@@ -16,18 +165,6 @@
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
       "score": null,
       "answers": null,
       "rank": null
