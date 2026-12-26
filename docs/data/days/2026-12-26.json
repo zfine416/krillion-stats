@@ -158,13 +158,56 @@
       "rank": 3
     },
     {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "licensetokrill69",
+      "score": 315,
+      "answers": [
+        {
+          "prompt": "Name a makeup or haircare brand",
+          "answer": "NARS",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something that has an electric version and a non-electric version",
+          "answer": "Dildo",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+          "answer": "Burna Boy",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a wild animal that lives in cities",
+          "answer": "Raccoon",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+          "answer": "Homosexuality",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a video game franchise with at least three games",
+          "answer": "Super Monkey Ball",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+          "answer": "Aniseed comfit",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 4
     },
     {
-      "username": "licensetokrill69",
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
