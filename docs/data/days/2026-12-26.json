@@ -1,27 +1,164 @@
 {
   "date": "2026-12-26",
-  "prompts": [],
+  "prompts": [
+    "Name a makeup or haircare brand",
+    "Name something that has an electric version and a non-electric version",
+    "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+    "Name a wild animal that lives in cities",
+    "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+    "Name a video game franchise with at least three games",
+    "Name a food that's smaller than a grape (one whole piece, not cut up)"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "idi0tsammich",
+      "score": 490,
+      "answers": [
+        {
+          "prompt": "Name a makeup or haircare brand",
+          "answer": "STMNT",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that has an electric version and a non-electric version",
+          "answer": "Breast pump",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+          "answer": "Skream",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a wild animal that lives in cities",
+          "answer": "Pacific krill",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+          "answer": "Sawed-off shotgun",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a video game franchise with at least three games",
+          "answer": "The Atlas",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+          "answer": "Peppercorn",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 440,
+      "answers": [
+        {
+          "prompt": "Name a makeup or haircare brand",
+          "answer": "Byredo",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that has an electric version and a non-electric version",
+          "answer": "Invitation",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+          "answer": "Polo & Pan",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a wild animal that lives in cities",
+          "answer": "Spotted lanternfly",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+          "answer": "Pornhub",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a video game franchise with at least three games",
+          "answer": "Uncharted",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+          "answer": "Caraway seed",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "deepseaman69",
+      "score": 435,
+      "answers": [
+        {
+          "prompt": "Name a makeup or haircare brand",
+          "answer": "Botanist",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something that has an electric version and a non-electric version",
+          "answer": "Window cleaner",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an artist or music group from outside the US with at least 500K monthly listeners on Spotify",
+          "answer": "The Paper Kites",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a wild animal that lives in cities",
+          "answer": "Red ant",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+          "answer": "Cocaine",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a video game franchise with at least three games",
+          "answer": "Banjo-Kazooie",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+          "answer": "Cashew",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
       "score": null,
       "answers": null,
       "rank": null
