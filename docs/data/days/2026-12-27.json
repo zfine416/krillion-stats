@@ -1,18 +1,112 @@
 {
   "date": "2026-12-27",
-  "prompts": [],
+  "prompts": [
+    "Name something that is flat and round",
+    "Name a sign or symptom of pregnancy",
+    "Name a word for a piece of something (like “slice”, single words only)",
+    "Name something a social media app lets you do to someone else's post or account (like follow it)",
+    "Name a non-human character from a Disney animation or Pixar movie",
+    "Name an expense that comes with owning or driving a car",
+    "Name a country with no repeated letters in its name"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "doctor_krill",
+      "score": 445,
+      "answers": [
+        {
+          "prompt": "Name something that is flat and round",
+          "answer": "Communion wafer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sign or symptom of pregnancy",
+          "answer": "Blurred vision",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+          "answer": "Dollop",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something a social media app lets you do to someone else's post or account (like follow it)",
+          "answer": "Ban",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a non-human character from a Disney animation or Pixar movie",
+          "answer": "Chuck",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an expense that comes with owning or driving a car",
+          "answer": "Bridge toll",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with no repeated letters in its name",
+          "answer": "Mali",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
-      "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "deepseaman69",
+      "score": 270,
+      "answers": [
+        {
+          "prompt": "Name something that is flat and round",
+          "answer": "Paper lid",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sign or symptom of pregnancy",
+          "answer": "Mood swings",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+          "answer": "Period",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something a social media app lets you do to someone else's post or account (like follow it)",
+          "answer": "Repost",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a non-human character from a Disney animation or Pixar movie",
+          "answer": "Max Goof",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an expense that comes with owning or driving a car",
+          "answer": "Car insurance",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a country with no repeated letters in its name",
+          "answer": "Peru",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "drewsolver",
