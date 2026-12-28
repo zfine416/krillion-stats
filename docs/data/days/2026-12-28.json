@@ -1,39 +1,262 @@
 {
   "date": "2026-12-28",
-  "prompts": [],
+  "prompts": [
+    "Name a country where bears live in the wild",
+    "Name something with physical numbered buttons",
+    "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+    "Name a job that only exists because of computers or the internet",
+    "Name a desert or mountain range",
+    "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+    "Name something designed to be mounted on a wall or ceiling"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 495,
+      "answers": [
+        {
+          "prompt": "Name a country where bears live in the wild",
+          "answer": "Bangladesh",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something with physical numbered buttons",
+          "answer": "Meat thermometer",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+          "answer": "Beirut",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a job that only exists because of computers or the internet",
+          "answer": "3D scanning technician",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a desert or mountain range",
+          "answer": "Pine Mountain",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+          "answer": "brakence",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something designed to be mounted on a wall or ceiling",
+          "answer": "Sex swing",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "tom_danks",
+      "score": 460,
+      "answers": [
+        {
+          "prompt": "Name a country where bears live in the wild",
+          "answer": "Syria",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something with physical numbered buttons",
+          "answer": "Electron microscope",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+          "answer": "A Prophet",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a job that only exists because of computers or the internet",
+          "answer": "Food delivery app driver",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a desert or mountain range",
+          "answer": "Aralar Range",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+          "answer": "sombr",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something designed to be mounted on a wall or ceiling",
+          "answer": "Digital photo frame",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "doctor_krill",
+      "score": 410,
+      "answers": [
+        {
+          "prompt": "Name a country where bears live in the wild",
+          "answer": "Tajikistan",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something with physical numbered buttons",
+          "answer": "DJ controller",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+          "answer": "Year One",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a job that only exists because of computers or the internet",
+          "answer": "Vibe coder",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a desert or mountain range",
+          "answer": "Catskills",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something designed to be mounted on a wall or ceiling",
+          "answer": "CO2 monitor",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "deepseaman69",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name a country where bears live in the wild",
+          "answer": "Myanmar",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something with physical numbered buttons",
+          "answer": "Game controller",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+          "answer": "Love",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a job that only exists because of computers or the internet",
+          "answer": "AI architect",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a desert or mountain range",
+          "answer": "Sahara",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+          "answer": "sombr",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something designed to be mounted on a wall or ceiling",
+          "answer": "Animal head",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 240,
+      "answers": [
+        {
+          "prompt": "Name a country where bears live in the wild",
+          "answer": "China",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something with physical numbered buttons",
+          "answer": "Intercom",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a job that only exists because of computers or the internet",
+          "answer": "Webcam model",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a desert or mountain range",
+          "answer": "Gobi",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something designed to be mounted on a wall or ceiling",
+          "answer": "Suction-cup dildo",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
