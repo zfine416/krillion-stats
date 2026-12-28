@@ -60,6 +60,104 @@
       "rank": 1
     },
     {
+      "username": "idi0tsammich",
+      "score": 420,
+      "answers": [
+        {
+          "prompt": "Name something that is flat and round",
+          "answer": "New York City Marathon medal",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sign or symptom of pregnancy",
+          "answer": "Pelvic pain",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+          "answer": "Ply",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something a social media app lets you do to someone else's post or account (like follow it)",
+          "answer": "Remind me",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a non-human character from a Disney animation or Pixar movie",
+          "answer": "Figaro",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an expense that comes with owning or driving a car",
+          "answer": "Axle",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country with no repeated letters in its name",
+          "answer": "Chad",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "drewsolver",
+      "score": 295,
+      "answers": [
+        {
+          "prompt": "Name something that is flat and round",
+          "answer": "Sawmill blade",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sign or symptom of pregnancy",
+          "answer": "Sensitivity to smells",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a word for a piece of something (like “slice”, single words only)",
+          "answer": "Smidge",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something a social media app lets you do to someone else's post or account (like follow it)",
+          "answer": "Remove a follower",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a non-human character from a Disney animation or Pixar movie",
+          "answer": "doug",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name an expense that comes with owning or driving a car",
+          "answer": "Windshield washer fluid",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country with no repeated letters in its name",
+          "answer": "Oman",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 3
+    },
+    {
       "username": "deepseaman69",
       "score": 270,
       "answers": [
@@ -106,19 +204,7 @@
           "tier": "plankton"
         }
       ],
-      "rank": 2
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "rank": 4
     },
     {
       "username": "licensetokrill69",
