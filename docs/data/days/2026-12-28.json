@@ -207,6 +207,55 @@
       "rank": 4
     },
     {
+      "username": "drewsolver",
+      "score": 320,
+      "answers": [
+        {
+          "prompt": "Name a country where bears live in the wild",
+          "answer": "Kazakhstan",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something with physical numbered buttons",
+          "answer": "Calculator",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a movie set outside the US but still on our planet (1,000+ IMDb votes)",
+          "answer": "Long Day's Journey Into Night",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a job that only exists because of computers or the internet",
+          "answer": "IT support",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a desert or mountain range",
+          "answer": "Adirondack High Peaks",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a music artist born in 2000 or later with over 500K monthly listeners on Spotify",
+          "answer": "Olivia Rodrigo",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name something designed to be mounted on a wall or ceiling",
+          "answer": "Mezuzah",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 5
+    },
+    {
       "username": "licensetokrill69",
       "score": 240,
       "answers": [
@@ -253,13 +302,7 @@
           "tier": "rare"
         }
       ],
-      "rank": 5
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "rank": 6
     }
   ]
 }
