@@ -1,12 +1,161 @@
 {
   "date": "2026-12-29",
-  "prompts": [],
+  "prompts": [
+    "Name something that gives off light without electricity",
+    "Name an international brand based in Europe",
+    "Name a mental health condition",
+    "Name a pro sports team with yellow in its logo",
+    "Name a restaurant chain that serves burgers",
+    "Name a chemical element with 7 or more letters",
+    "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC"
+  ],
   "players": [
     {
+      "username": "idi0tsammich",
+      "score": 360,
+      "answers": [
+        {
+          "prompt": "Name something that gives off light without electricity",
+          "answer": "Bioluminescent plankton",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an international brand based in Europe",
+          "answer": "Charles Tyrwhitt",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a mental health condition",
+          "answer": "Oppositional defiant disorder",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a pro sports team with yellow in its logo",
+          "answer": "AS Roma",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a restaurant chain that serves burgers",
+          "answer": "Bareburger",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a chemical element with 7 or more letters",
+          "answer": "Krypton",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+          "answer": "Mongolia",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "username": "licensetokrill69",
+      "score": 325,
+      "answers": [
+        {
+          "prompt": "Name something that gives off light without electricity",
+          "answer": "Bioluminescence",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name an international brand based in Europe",
+          "answer": "BabyBjörn",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a mental health condition",
+          "answer": "Munchausen syndrome by proxy",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a pro sports team with yellow in its logo",
+          "answer": "Savannah Bananas",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a restaurant chain that serves burgers",
+          "answer": "Fuddruckers",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a chemical element with 7 or more letters",
+          "answer": "alu",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+          "answer": "Tanzania",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 2
+    },
+    {
       "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 280,
+      "answers": [
+        {
+          "prompt": "Name something that gives off light without electricity",
+          "answer": "Deep-sea fish",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an international brand based in Europe",
+          "answer": "Intimissimi",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a mental health condition",
+          "answer": "Dissociative identity disorder",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a pro sports team with yellow in its logo",
+          "answer": "Pittsburgh Pirates",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a restaurant chain that serves burgers",
+          "answer": "Culver's",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a chemical element with 7 or more letters",
+          "answer": "Hydrogen",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+          "answer": "Tajikistan",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
     },
     {
       "username": "doctor_krill",
@@ -16,18 +165,6 @@
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
       "score": null,
       "answers": null,
       "rank": null
