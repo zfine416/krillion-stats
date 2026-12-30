@@ -11,6 +11,55 @@
   ],
   "players": [
     {
+      "username": "tom_danks",
+      "score": 465,
+      "answers": [
+        {
+          "prompt": "Name something that gives off light without electricity",
+          "answer": "Bioluminescent algae",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an international brand based in Europe",
+          "answer": "Intimissimi",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a mental health condition",
+          "answer": "Tachophobia",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a pro sports team with yellow in its logo",
+          "answer": "Orlando City",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a restaurant chain that serves burgers",
+          "answer": "Shah's Halal Food",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a chemical element with 7 or more letters",
+          "answer": "Magnesium",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country that shares a land border with Russia, China, Brazil, Germany, or the DRC",
+          "answer": "Tanzania",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 1
+    },
+    {
       "username": "idi0tsammich",
       "score": 360,
       "answers": [
@@ -57,7 +106,7 @@
           "tier": "schooler"
         }
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "username": "licensetokrill69",
@@ -106,7 +155,7 @@
           "tier": "deepcut"
         }
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "username": "deepseaman69",
@@ -155,7 +204,7 @@
           "tier": "rare"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "username": "doctor_krill",
@@ -165,12 +214,6 @@
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
       "score": null,
       "answers": null,
       "rank": null
