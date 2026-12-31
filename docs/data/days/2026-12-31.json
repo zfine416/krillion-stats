@@ -1,33 +1,213 @@
 {
   "date": "2026-12-31",
-  "prompts": [],
+  "prompts": [
+    "Name something invented in the last 100 years",
+    "Name an animal with a one-word name ending in -er or -or",
+    "Name a sauce or condiment brand",
+    "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+    "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+    "Name something transparent (no liquids or gases)",
+    "Name a country still in 2026 when Germany enters 2027"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "idi0tsammich",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 495,
+      "answers": [
+        {
+          "prompt": "Name something invented in the last 100 years",
+          "answer": "Sunrise alarm clock",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an animal with a one-word name ending in -er or -or",
+          "answer": "Liger",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a sauce or condiment brand",
+          "answer": "Hot Ones",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+          "answer": "Lucky Hank",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+          "answer": "Cricket ground",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something transparent (no liquids or gases)",
+          "answer": "Kaleidoscope object cell",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a country still in 2026 when Germany enters 2027",
+          "answer": "Trinidad and Tobago",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
       "username": "licensetokrill69",
+      "score": 470,
+      "answers": [
+        {
+          "prompt": "Name something invented in the last 100 years",
+          "answer": "Cochlear implant",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with a one-word name ending in -er or -or",
+          "answer": "Digger",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sauce or condiment brand",
+          "answer": "365 Everyday Value",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+          "answer": "One Punch Man",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+          "answer": "Biosphere reserve",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name something transparent (no liquids or gases)",
+          "answer": "Tinted glasses",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a country still in 2026 when Germany enters 2027",
+          "answer": "Ecuador",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "deepseaman69",
+      "score": 410,
+      "answers": [
+        {
+          "prompt": "Name something invented in the last 100 years",
+          "answer": "Stud finder",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name an animal with a one-word name ending in -er or -or",
+          "answer": "Entlebucher",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sauce or condiment brand",
+          "answer": "BOB",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+          "answer": "Archie",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+          "answer": "Meadow",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name something transparent (no liquids or gases)",
+          "answer": "Light bulb",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a country still in 2026 when Germany enters 2027",
+          "answer": "Saint Kitts and Nevis",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "idi0tsammich",
+      "score": 350,
+      "answers": [
+        {
+          "prompt": "Name something invented in the last 100 years",
+          "answer": "DJ controller",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name an animal with a one-word name ending in -er or -or",
+          "answer": "Kitter",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a sauce or condiment brand",
+          "answer": "Colman's",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a TV show where the main character’s name is in the title (1,000+ IMDb votes)",
+          "answer": "Everybody Hates Chris",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a type of place covered in grass, trees, or other plants (like a forest or field)",
+          "answer": "Grassy hills",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something transparent (no liquids or gases)",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a country still in 2026 when Germany enters 2027",
+          "answer": "France",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
