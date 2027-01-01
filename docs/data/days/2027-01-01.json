@@ -60,6 +60,104 @@
       "rank": 1
     },
     {
+      "username": "licensetokrill69",
+      "score": 415,
+      "answers": [
+        {
+          "prompt": "Name something that’s naturally white",
+          "answer": "Coral skeleton",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you wear on your hands, fingers, or wrists",
+          "answer": "Mood ring",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a food that’s served rolled up",
+          "answer": "Kathi roll",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name one of the 50 largest countries in the world by area",
+          "answer": "Democratic Republic of the Congo",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+          "answer": "Japanese Chin",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+          "answer": "Tu BiShvat",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+          "answer": "eaw",
+          "score": 85,
+          "tier": "deepcut"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "username": "tom_danks",
+      "score": 230,
+      "answers": [
+        {
+          "prompt": "Name something that’s naturally white",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name something you wear on your hands, fingers, or wrists",
+          "answer": "Thimble",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a food that’s served rolled up",
+          "answer": "Egg roll",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name one of the 50 largest countries in the world by area",
+          "answer": "Chad",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+          "answer": "Pomapoo",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+          "answer": "Easter",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+          "answer": "wrap",
+          "score": 30,
+          "tier": "schooler"
+        }
+      ],
+      "rank": 3
+    },
+    {
       "username": "deepseaman69",
       "score": 210,
       "answers": [
@@ -106,7 +204,7 @@
           "tier": "plankton"
         }
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "username": "idi0tsammich",
@@ -155,22 +253,10 @@
           "tier": "rare"
         }
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "licensetokrill69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
-      "username": "tom_danks",
       "score": null,
       "answers": null,
       "rank": null
