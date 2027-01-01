@@ -1,27 +1,164 @@
 {
   "date": "2027-01-01",
-  "prompts": [],
+  "prompts": [
+    "Name something that’s naturally white",
+    "Name something you wear on your hands, fingers, or wrists",
+    "Name a food that’s served rolled up",
+    "Name one of the 50 largest countries in the world by area",
+    "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+    "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+    "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)"
+  ],
   "players": [
     {
-      "username": "deepseaman69",
-      "score": null,
-      "answers": null,
-      "rank": null
-    },
-    {
       "username": "doctor_krill",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "score": 440,
+      "answers": [
+        {
+          "prompt": "Name something that’s naturally white",
+          "answer": "Talc",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you wear on your hands, fingers, or wrists",
+          "answer": "ECG watch",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a food that’s served rolled up",
+          "answer": "Bubble Tape",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name one of the 50 largest countries in the world by area",
+          "answer": "Democratic Republic of the Congo",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+          "answer": "Yorkipoo",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+          "answer": "Shoe Day",
+          "score": 85,
+          "tier": "deepcut"
+        },
+        {
+          "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+          "answer": "reaper",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 1
     },
     {
-      "username": "drewsolver",
-      "score": null,
-      "answers": null,
-      "rank": null
+      "username": "deepseaman69",
+      "score": 210,
+      "answers": [
+        {
+          "prompt": "Name something that’s naturally white",
+          "answer": "Bird poop",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you wear on your hands, fingers, or wrists",
+          "answer": "Screenless fitness band",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name a food that’s served rolled up",
+          "answer": "Crepe",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name one of the 50 largest countries in the world by area",
+          "answer": "Canada",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+          "answer": "Chihuahua",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+          "answer": "Martin Luther King Jr. Day",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+          "answer": "pear",
+          "score": 10,
+          "tier": "plankton"
+        }
+      ],
+      "rank": 2
     },
     {
       "username": "idi0tsammich",
+      "score": 190,
+      "answers": [
+        {
+          "prompt": "Name something that’s naturally white",
+          "answer": "Phlegm",
+          "score": 60,
+          "tier": "rare"
+        },
+        {
+          "prompt": "Name something you wear on your hands, fingers, or wrists",
+          "answer": "gmov",
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name a food that’s served rolled up",
+          "answer": null,
+          "score": 0,
+          "tier": null
+        },
+        {
+          "prompt": "Name one of the 50 largest countries in the world by area",
+          "answer": "Brazil",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a dog breed that weighs under 25 pounds (11 kg) on average",
+          "answer": "Shih Tzu",
+          "score": 10,
+          "tier": "plankton"
+        },
+        {
+          "prompt": "Name a holiday celebrated anywhere in the world in January, February, March, or April",
+          "answer": "Arbor Day",
+          "score": 30,
+          "tier": "schooler"
+        },
+        {
+          "prompt": "Name a 3+ letter word using only the letters in “HAPPY NEW YEAR” (letters can repeat)",
+          "answer": "wap",
+          "score": 60,
+          "tier": "rare"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "username": "drewsolver",
       "score": null,
       "answers": null,
       "rank": null
